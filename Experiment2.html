@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2 id="heading">Welcome</h2>
+
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+
+<p>First Paragraph</p>
+<p>Second Paragraph</p>
+
+<button>Click Me</button>
+<button>Submit</button>
+
+<h3 class="info">Old Text</h3>
+
+<script>
+document.getElementById("heading").style.backgroundColor = "yellow";
+
+document.querySelectorAll("li").forEach(x => {
+    x.style.color = "blue";
+});
+
+document.querySelectorAll("button").forEach(x => {
+    x.onclick = () => x.textContent = "Clicked!";
+});
+
+document.querySelectorAll("p").forEach(x => {
+    x.style.fontSize = "25px";
+});
+
+document.querySelector(".info").textContent = "New Text";
+</script>
+
+</body>
+</html>
