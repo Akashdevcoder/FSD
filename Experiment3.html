@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<button id="btn">Click Me</button>
+<p id="msg"></p>
+
+<input type="text" id="txt" placeholder="Enter text">
+<p id="output"></p>
+
+<input type="password" id="pass" placeholder="Password">
+<p id="strength"></p>
+
+<script>
+document.body.onclick = function() {
+    alert("Body Clicked!");
+};
+
+btn.onclick = function(e) {
+    e.stopPropagation();
+    btn.textContent = "Clicked!";
+    msg.textContent = "Success!";
+};
+
+txt.oninput = function() {
+    output.textContent = txt.value;
+};
+
+pass.oninput = function() {
+    let n = pass.value.length;
+
+    strength.textContent =
+        n < 4 ? "Weak" :
+        n < 8 ? "Medium" : "Strong";
+};
+</script>
+
+</body>
+</html>
