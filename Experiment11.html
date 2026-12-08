@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="alert('Button Clicked!')">
+Click Me
+</button>
+
+<h2 onmouseover="this.style.color='red'">
+Move Mouse Here
+</h2>
+
+<input type="text" onkeyup="show(this.value)">
+
+<p id="output"></p>
+
+<input type="text" onfocus="this.style.background='yellow'">
+
+<script>
+function show(value) {
+    document.getElementById("output").innerHTML = value;
+}
+</script>
+
+</body>
+</html>
